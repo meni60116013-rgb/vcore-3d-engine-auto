@@ -71,3 +71,14 @@ Antes de cobrar: validar con un contador el régimen y obligaciones aplicables, 
 ## 7. Criterios de evidencia
 
 Cada hito se considera completado solo con evidencia verificable: commit, ejecución CI, URL accesible, prueba reproducible o confirmación del proveedor. Las propuestas no se reportan como implementaciones.
+
+## 8. Propiedad intelectual y dependencias
+
+Hallazgos adicionales de la revisión:
+- No se encontró un archivo `LICENSE` en la raíz del repositorio.
+- No se encontró `package-lock.json`.
+- La aplicación carga Three.js desde un CDN fijado a versión; antes de comercializar se debe registrar la licencia de Three.js y de cualquier otra dependencia incorporada, conservar avisos exigidos y revisar los términos de los recursos externos.
+- La ausencia de un archivo LICENSE no convierte el repositorio en software de libre uso: por defecto, no concede a terceros una licencia abierta. El titular debe confirmar que posee o controla los derechos sobre todo el código, marcas, recursos y aportaciones antes de otorgar licencias comerciales.
+- No agregar una licencia de terceros ni cambiar la visibilidad del repositorio sin decisión expresa del titular.
+
+Puerta adicional obligatoria antes de ventas: confirmar titularidad y procedencia de contribuciones, auditar dependencias y decidir una licencia comercial/EULA propia. No presentar la ausencia de LICENSE como impedimento para que el titular explote derechos que realmente posee; sí es un bloqueo para conceder términos claros a clientes y colaboradores.
